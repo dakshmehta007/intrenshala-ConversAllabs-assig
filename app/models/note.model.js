@@ -1,10 +1,4 @@
-const mongoose = require('mongoose');
+// Temporary in-memory store for demo
+let notes = [];
 
-const NoteSchema = mongoose.Schema({
-    title: String,
-    content: String
-}, {
-    timestamps: true
-});
-
-module.exports = mongoose.model('Note', NoteSchema);
+module.exports = notes;
